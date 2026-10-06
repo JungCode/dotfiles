@@ -5,8 +5,9 @@
 #   nord        nordic     (nvim) + nord           (kitty) + nord       (tmux)
 #   catppuccin  catppuccin (nvim) + catppuccin     (kitty) + catppuccin (tmux)
 #   rosepine    rose-pine  (nvim) + rose-pine      (kitty) + rose-pine  (tmux)
+#   githubdark  github_dark_default(nvim) + github-dark (kitty) + github-dark (tmux)
 #
-# Usage: theme/switch.sh current|nord|catppuccin|rosepine
+# Usage: theme/switch.sh current|nord|catppuccin|rosepine|githubdark
 # Uses `case` rather than associative arrays so it still runs on the bash
 # 3.2 that ships with macOS.
 set -euo pipefail
@@ -35,8 +36,13 @@ case "$THEME" in
     TMUX_CONF="rose-pine.conf"
     NVIM_SCHEME="rose-pine"
     ;;
+  githubdark)
+    KITTY_CONF="github-dark.conf"
+    TMUX_CONF="github-dark.conf"
+    NVIM_SCHEME="github_dark_default"
+    ;;
   *)
-    echo "Usage: $0 current|nord|catppuccin|rosepine" >&2
+    echo "Usage: $0 current|nord|catppuccin|rosepine|githubdark" >&2
     exit 1
     ;;
 esac
