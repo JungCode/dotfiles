@@ -3,7 +3,10 @@ return {
   build = "cargo build --release",
   opts = {
     completion = {
-      ghost_text = { enabled = false }, -- Disable ghost text
+      ghost_text = {
+        enabled = true,
+        show_without_selection = true,
+      },
 
       list = {
         selection = {

@@ -14,4 +14,4 @@ My terminal and editor configuration, kept in one repository.
 
 Clone the repository to `~/dotfiles`, then link the configurations you use into their expected locations under `~/.config`. tmux also uses `~/.tmux.conf`; see the README in each directory for more details.
 
-To change the shared theme, run `~/dotfiles/theme/switch.sh nord`. Available themes are `current`, `nord`, `catppuccin`, `rosepine`, and `githubdark`.
+To change the shared theme, run `~/dotfiles/theme/switch.sh nord`. Available themes are `current`, `nord`, `catppuccin`, `rosepine`, and `solarized`.

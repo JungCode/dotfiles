@@ -14,7 +14,6 @@ local MAP = {
   solarized = "solarized-osaka",
   catppuccin = "catppuccin",
   rosepine = "rose-pine",
-  githubdark = "github_dark_default",
 }
 
 function M.colorscheme()

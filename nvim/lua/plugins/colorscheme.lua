@@ -120,45 +120,6 @@ return {
     },
   },
   {
-    -- https://github.com/projekt0n/github-nvim-theme
-    "projekt0n/github-nvim-theme",
-    name = "github-theme",
-    lazy = false,
-    priority = 1000,
-    opts = {
-      options = {
-        -- Keep the editor background transparent so kitty's
-        -- background_opacity/blur shows through, matching the other themes.
-        transparent = true,
-        terminal_colors = true,
-        -- Don't darken floats/sidebars -- that would paint a solid
-        -- background over the transparent one.
-        darken = {
-          floats = false,
-          sidebars = { enable = false },
-        },
-        styles = {
-          comments = "italic",
-          keywords = "italic",
-          functions = "bold",
-          variables = "NONE",
-          types = "NONE",
-        },
-      },
-      -- GitHub's default border color (#161b22) is almost identical to the
-      -- canvas, so window separators and float borders become invisible.
-      -- The lazygit popup especially: snacks generates its inactive border
-      -- straight from FloatBorder, which rendered as a black border. Use a
-      -- visible grey instead.
-      groups = {
-        all = {
-          FloatBorder = { fg = "#8b949e" },
-          WinSeparator = { fg = "#484f58" },
-        },
-      },
-    },
-  },
-  {
     "LazyVim/LazyVim",
     opts = {
       colorscheme = require("config.theme").colorscheme(),
